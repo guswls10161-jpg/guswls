@@ -1,0 +1,10 @@
+{
+  "trigger": "Initial corrective arm collected many software fixtures, no IC pin benchmark usable; fixed query fourth hit HTTP rate limit.",
+  "fixed": [
+    "KiCad breakout",
+    "KiCad keyboard"
+  ],
+  "prompt": "Improve discovery of reusable geometric samples for an electronic routing experiment. Your previous searches for interposer layout geometry and KiCad server boards yielded zero IC matches and many irrelevant software projects. Now return two complementary new queries that should find original, already routed physical hardware boards with many vias or tracks. For each, use KiCad plus exactly one common, specific electronic product keyword. Choose two different kinds of actual hardware, not a server, a package, software, protocols, projects by name or vendor names. Avoid general words like PCB, hardware or board. Only letters or digits. English only. No operators, punctuation or filters. Examples will not be supplied. Return JSON only.",
+  "max_trees_per_arm": 4,
+  "queries_per_arm": 2
+}

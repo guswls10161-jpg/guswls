@@ -1,0 +1,103 @@
+{
+  "folds": [
+    {
+      "brain_path": "lite/models/fold1.npz",
+      "brain_sha": "e4b4df5f82e85210359231d99e3d37ac441ad4e306d2cb2ef002a5bcae9a368f",
+      "counts": {
+        "actor": 2996,
+        "critic": 2897,
+        "gnn": 5313
+      },
+      "excluded": [
+        "small_1",
+        "medium_1",
+        "large_1"
+      ],
+      "fold": 1,
+      "labels_sha": "d9d18ee208de1faa3001187c131a2d6a10ff410e7cf45e167f35bf4f7648b5b3",
+      "model_bytes": 49672,
+      "qwen_path": "lite/models/fold1.json",
+      "qwen_selected": 8,
+      "qwen_sha": "96003b0e63b965fedb088d9bb9f300ab3a1539fa8371b49524b9ba2be08ef90d",
+      "selected": 48,
+      "source_checkpoint_bytes": 153071,
+      "teacher_brain_sha": "26d30162d5d5d1401c41c7b5271bb88ccb69fae4e28844eb18434b1c17b2bef6",
+      "teacher_qwen_sha": "0ef8f068861339a366b626b162102d379c9034634fbc3280b0aabcd64a60f848",
+      "training": [
+        "large_2",
+        "large_3",
+        "medium_2",
+        "medium_3",
+        "small_2",
+        "small_3"
+      ]
+    },
+    {
+      "brain_path": "lite/models/fold2.npz",
+      "brain_sha": "1abba7a7dc9f9332a395b3b0158cbefc8261ad8127be7579719643ac4afa4d0e",
+      "counts": {
+        "actor": 2996,
+        "critic": 2897,
+        "gnn": 5313
+      },
+      "excluded": [
+        "small_2",
+        "medium_2",
+        "large_2"
+      ],
+      "fold": 2,
+      "labels_sha": "e8eb8f89ad2abde091d51ff36043d6b9b03fa1a51a3d1e13e220cffdfc298c94",
+      "model_bytes": 49672,
+      "qwen_path": "lite/models/fold2.json",
+      "qwen_selected": 8,
+      "qwen_sha": "de533bbdd9bc37f4d73ac4d94e04f2029cb43ed7ad48bc60ba6781fc92a44f4a",
+      "selected": 24,
+      "source_checkpoint_bytes": 153071,
+      "teacher_brain_sha": "cc4f15072905e10326d0c9f84a03b32f85cf4c9cb6cb84df5e6fa343c65c460a",
+      "teacher_qwen_sha": "3c08e81babfa59b19eb219dbe911e28002eaa714368ed8f191a9537e6d040650",
+      "training": [
+        "large_1",
+        "large_3",
+        "medium_1",
+        "medium_3",
+        "small_1",
+        "small_3"
+      ]
+    },
+    {
+      "brain_path": "lite/models/fold3.npz",
+      "brain_sha": "4a0799d856659c301132d5e39717a7788bc35f669d0b248ea9aa1cca01ec46bd",
+      "counts": {
+        "actor": 2996,
+        "critic": 2897,
+        "gnn": 5313
+      },
+      "excluded": [
+        "small_3",
+        "medium_3",
+        "large_3"
+      ],
+      "fold": 3,
+      "labels_sha": "e196a2880a17c35c9c71e3f8890ad6e1497a334f9e48ea1bc1026810cb17b6e2",
+      "model_bytes": 49672,
+      "qwen_path": "lite/models/fold3.json",
+      "qwen_selected": 8,
+      "qwen_sha": "3b15741ccedb58ce693a48de06bb7e4ada4adc9587ed029f0a98b25dcacd7d04",
+      "selected": 8,
+      "source_checkpoint_bytes": 153071,
+      "teacher_brain_sha": "5f92eea20067a0ca04b8dc518fb0f6361ee914faee8fdc5f42d00d28b138659a",
+      "teacher_qwen_sha": "8b3ba38489c9873aa5a7d79cc86a00364daf580bde46fd640dcc145a19b446ff",
+      "training": [
+        "large_1",
+        "large_2",
+        "medium_1",
+        "medium_2",
+        "small_1",
+        "small_2"
+      ]
+    }
+  ],
+  "format": 1,
+  "locked_v18_sha": "99182a53b57785ce9d7f4b62205c5abb64eee493615789f3da2de2e1d5ac191c",
+  "model_bytes": 149016
+}

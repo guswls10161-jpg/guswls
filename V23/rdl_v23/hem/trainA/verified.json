@@ -1,0 +1,1 @@
+{"status":"PASS","sha256":"28dede84aac0f7d2e3c214a1a7c4d7fc3398699464f3be346db0a3f424cef957","selected":1,"adam_steps":20,"rollouts_with_high_gradient":1688,"rollouts_with_low_gradient":1688,"rollouts":2144,"closed":1839,"lp":15541,"children":4234,"cuts":14584,"measured_s":224.0242731027538,"informative_groups":312}

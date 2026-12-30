@@ -1,0 +1,188 @@
+{
+  "report": {
+    "status": "PASS",
+    "locked_model": "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b",
+    "model_rehashed": true,
+    "live_source": "g03-5",
+    "agent_calls": [
+      {
+        "key": "agent_decision_0",
+        "accepted": true,
+        "seconds": 3.312999999965541,
+        "usage": {
+          "completion_tokens": 201,
+          "prompt_tokens": 1059,
+          "total_tokens": 1260,
+          "prompt_tokens_details": {
+            "cached_tokens": 115
+          }
+        }
+      },
+      {
+        "key": "agent_diagnosis_0",
+        "accepted": true,
+        "seconds": 1.7349999999860302,
+        "usage": {
+          "completion_tokens": 125,
+          "prompt_tokens": 249,
+          "total_tokens": 374,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      {
+        "key": "agent_evidence_0",
+        "accepted": true,
+        "seconds": 3.297000000020489,
+        "usage": {
+          "completion_tokens": 181,
+          "prompt_tokens": 2728,
+          "total_tokens": 2909,
+          "prompt_tokens_details": {
+            "cached_tokens": 115
+          }
+        }
+      },
+      {
+        "key": "agent_follow_0",
+        "accepted": true,
+        "seconds": 2.327999999979511,
+        "usage": {
+          "completion_tokens": 76,
+          "prompt_tokens": 2430,
+          "total_tokens": 2506,
+          "prompt_tokens_details": {
+            "cached_tokens": 115
+          }
+        }
+      },
+      {
+        "key": "agent_q1_0",
+        "accepted": true,
+        "seconds": 1.875,
+        "usage": {
+          "completion_tokens": 133,
+          "prompt_tokens": 632,
+          "total_tokens": 765,
+          "prompt_tokens_details": {
+            "cached_tokens": 1
+          }
+        }
+      },
+      {
+        "key": "agent_q2_0",
+        "accepted": true,
+        "seconds": 2.4070000000065193,
+        "usage": {
+          "completion_tokens": 127,
+          "prompt_tokens": 1328,
+          "total_tokens": 1455,
+          "prompt_tokens_details": {
+            "cached_tokens": 115
+          }
+        }
+      },
+      {
+        "key": "agent_q3_0",
+        "accepted": true,
+        "seconds": 2.812999999965541,
+        "usage": {
+          "completion_tokens": 132,
+          "prompt_tokens": 2255,
+          "total_tokens": 2387,
+          "prompt_tokens_details": {
+            "cached_tokens": 115
+          }
+        }
+      }
+    ],
+    "lexical_screen": {
+      "fixed": {
+        "counts": {
+          "other": 28,
+          "eda": 28,
+          "cuts": 8
+        },
+        "domains": [
+          "baike.baidu.com",
+          "dl.acm.org",
+          "docs.amd.com",
+          "doi.org",
+          "github.com",
+          "hyper.ai",
+          "ieeexplore.ieee.org",
+          "mlforsystems.org",
+          "neurips.cc",
+          "std.samr.gov.cn",
+          "www.limchip.com",
+          "www.sciencedirect.com",
+          "zenodo.org",
+          "zh.wikipedia.org"
+        ],
+        "topical_urls_not_in_v22": 33,
+        "note": "Lexical screen on titles and snippets. Candidate URLs are not independent source designs or proven useful examples."
+      },
+      "gemma": {
+        "counts": {
+          "eda": 6,
+          "other": 54,
+          "cuts": 6
+        },
+        "domains": [
+          "dl.acm.org",
+          "doi.org",
+          "par.nsf.gov",
+          "www.researchgate.net",
+          "www.sciencedirect.com"
+        ],
+        "topical_urls_not_in_v22": 12,
+        "note": "Lexical screen on titles and snippets. Candidate URLs are not independent source designs or proven useful examples."
+      }
+    }
+  },
+  "hashes": {
+    "catalog23.py": "7b8e50cc8637fc32d9cf07efab1ccc5be03dc67043145a126f14abe8a05bb784",
+    "decision.json": "846e0d9550c4babf4a3d8bd930c6fb323c414340c675a5527765be9e8ee4a6a2",
+    "gemma23.py": "4020d539efdb6df33a7d2ed722e5ed46825122c2b2ce160cf6d78795af3fa3d7",
+    "install23.py": "ccd91d7ae007eadec94659fc4b5e967b32db24df6fbc2cda7ea9cb715b2783a0",
+    "logs/agent_decision_0.json": "5446a017acd2ed4a3cd81059703b954a45dd2e71dbebae2efb9dd41253028147",
+    "logs/agent_diagnosis_0.json": "78aa3371533859c8c497d29a262b1a8059dbe03fed41963897872b2bebfb7d53",
+    "logs/agent_evidence_0.json": "20ce8db576c5030c693c8f356407a321241cef1ad7dec3e39c1a7d1bd5567d73",
+    "logs/agent_follow_0.json": "933975ede512ec0475df9793eede19631b9265541c68623456bc4e7482051781",
+    "logs/agent_q1_0.json": "fde5fb1ed92eb93805da0bfdfc5b1b7ef9126be2dc848e4f284ce7e5f65f3483",
+    "logs/agent_q2_0.json": "d4f9cdddb31035699254ff6383afa3814a91bf743dc5376b751f8ce8b6cc034e",
+    "logs/agent_q3_0.json": "34180122ba6e2730319f59de2f72dfb3a21683f0047943a969df7aa369c0f7d9",
+    "logs/f01.json": "6805f1fc66f20b443d2fd757d7fb9a00fa580fa2226129bacbd3f056d79a2b14",
+    "logs/f02.json": "fe3fb3a1436324a291fd35cbe7f96a9d43cbb2a1e3277e92ec35da54040f0d98",
+    "logs/f03.json": "ab7a544a71c3c3a015a3a8bbaa111536099aadd4c6d60e117e06c65682cc40cb",
+    "logs/f04.json": "68a639fc3f75a160275ca5ba5ecbe21f23c237cdf03487dd69b1b6586db2d8e3",
+    "logs/f05.json": "06a2d65a4673349ceb86ed1a5f1e4b7f21d3a48aabd7026c8c217a136470ecb8",
+    "logs/f06.json": "29eca21a022f195fbc16890323e7cd0af794c6354769b433648b0993d019e95b",
+    "logs/f07.json": "ad511ef542ade65fb10222c25e5260df4c80e936bb2e0512193825ea9164528d",
+    "logs/f08.json": "1c389413d824113f702f571fe47a0df9de5fa1ac2c58a2a0f658ed4b964e50fd",
+    "logs/f09.json": "01417182f62557f008c04d0f2fae183706e5bc7c011013e652acc7754187c827",
+    "logs/f10.json": "fa6a564558c2e2a22be96db8e7990bcdd31681620b8355edd45a5a909f90be17",
+    "logs/f11.json": "e54d3c1660b80993c73c8135afdf3e9f0a66efb1b5cc6acdaa3f6d031d4c6a49",
+    "logs/g01.json": "85fc713f3de5779905f335292a52dde2538326837c42fe2a7d84bdd861d861f0",
+    "logs/g02.json": "ce5634fdf880b4b1cdd8ba3eeec50a532b74a5f6540283e65948a022c4d7bfa1",
+    "logs/g03.json": "e7db58743954c6a8fb5a0f280719147da639ba90a6bda87c7f6c4d32f661a8dd",
+    "logs/g04.json": "c4103c6fc66fd07158f598178d83bb810d7d8ab1268faf6d6f391fa0ed4c6617",
+    "logs/g05.json": "29716bf4d0e3c03593c9f47246b67761f2de4fc286ef3cb4f345d66adb64c39a",
+    "logs/g06.json": "0bcd98f57c30b0224d406e0c4528ea0def15178c4a0c551edc4d16040a770cd2",
+    "logs/g07.json": "2fbd6fe42cc3604355eac66cf3331bf95900f4722ac24686a572cde49621d551",
+    "logs/g08.json": "f90de30f7dbf2b4e714e5008869b9a2f1ae97151962b4dcc61d8a10f26012d83",
+    "logs/g09.json": "73a629cbaee9b8a169ee0983de0651d326e4a79c662b93dfffcd4c456f96ea68",
+    "logs/g10.json": "bb508d9fa7a48c7e859d3f071e01d2dac6f040aa3d58f1a5772a5fa388746f37",
+    "logs/g11.json": "8e2d34d58ddcd23f4b91cbff252190268f8cfface849495d49f17275e9eee920",
+    "logs/server_54480.log": "b0d136903292c6a2c44a75d07554d70f6d506843cbf075d484bfff4f60973c8e",
+    "metasearch.py": "1a5dfb68c4cbafd0cee214c7123037410cd7fd4f28985cade7301cbfee50a1cc",
+    "README.md": "60772c38e3c4d1075295454e76b9d501c5419a41f6fcd597ad18c483d98ad348",
+    "runtime-lock.json": "9162a7fe786cbcbe348ef343b1addf8991f42fc2a416ddf509a78a8bf2dbd155",
+    "summary.json": "4239b843ff5c2f353fcd604749d23bd85cedc3b9b6c10846fc8c4ec381ba35f1",
+    "sx.yml": "5c6e8c31d4d63263b5868a3faa250ac21459b070055cfe9392c68e2538dd08d9",
+    "sx_install.json": "c79859d04d0832b8ef0ae518d791a96a27e8059d54cdfbedda6903a78c16c749",
+    "test_tools23.py": "72e01f154a0714d8fc358e43600e2d6e81e7aaaf7ec0f34f677143fb3bee1540",
+    "verify23.py": "b5747304f9f7283f3a7f60f385b1f5300a79be5ce3629294975ab4b664258ff0"
+  }
+}

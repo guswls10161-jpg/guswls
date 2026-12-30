@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "source": "qwen/nogemma/gen0.json",
+  "source_sha": "097927331596534446550dcdcb2c3155f759e5288e40d6e60d11066b82cb08d2",
+  "proposals": [
+    {
+      "id": "q0x6",
+      "code": "r*f+g-s02135",
+      "policy": {
+        "cut": "((r*f)+(g-s))",
+        "legacy_branch": true,
+        "limit": 2,
+        "scan": 24,
+        "rounds": 25,
+        "patience": 5,
+        "switch": 6
+      }
+    },
+    {
+      "id": "q0x0",
+      "code": "r+e*s>g20223",
+      "policy": {
+        "cut": "((r+e)*max(s,g))",
+        "legacy_branch": true,
+        "limit": 4,
+        "scan": 12,
+        "rounds": 30,
+        "patience": 4,
+        "switch": 4
+      }
+    },
+    {
+      "id": "q0x7",
+      "code": "r<e+g*v42510",
+      "policy": {
+        "cut": "(min(r,e)+(g*v))",
+        "legacy_branch": true,
+        "limit": 8,
+        "scan": 24,
+        "rounds": 45,
+        "patience": 3,
+        "switch": 1
+      }
+    },
+    {
+      "id": "q0x2",
+      "code": "s-v*r+g52340",
+      "policy": {
+        "cut": "((s-v)*(r+g))",
+        "legacy_branch": true,
+        "limit": 10,
+        "scan": 24,
+        "rounds": 35,
+        "patience": 6,
+        "switch": 1
+      }
+    }
+  ],
+  "ids": [
+    "z000",
+    "z001",
+    "z002",
+    "z003",
+    "z004",
+    "z005",
+    "z006",
+    "z007",
+    "z008",
+    "z009",
+    "z010",
+    "z011",
+    "z012",
+    "z013",
+    "z014",
+    "z015",
+    "z016",
+    "z017",
+    "z018",
+    "z019",
+    "z020",
+    "z021",
+    "z022",
+    "z023",
+    "z024"
+  ],
+  "phases": [
+    "qheldA",
+    "qheldB",
+    "qheldC"
+  ],
+  "hem": false,
+  "rationale": "First frozen no-Gemma stage0 proposal for each of four distinct limits 2,4,8,10. This panel tests ranking among different complete policies, not the isolated effect of the limit.",
+  "denominator": "All 25 predeclared small z keys. Run only physically solved keys. Compute totals on all-policy, all-repeat verified boards. Per-pair evidence needs both complete.",
+  "eligibility": "Three certified runs per arm on one physical path and matching objective. Same reproducible counts per arm across repetitions. Require fewer LPs, no more children, first proof faster and at least 2 of 3 wins, slower-to-faster median ratio >=1.03. Retain every qualifying unordered pair, use a board-balanced accuracy estimate.",
+  "score": "Highest frozen constrained log probability among these four only. No model decisions, thresholds or selection adjusted with this test."
+}
