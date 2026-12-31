@@ -1,0 +1,6 @@
+# Preserve exact bytes for the file manifest, including on Windows.
+* -text
+*.pt binary
+*.npz binary
+*.safetensors binary
+*.png binary

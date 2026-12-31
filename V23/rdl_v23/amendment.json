@@ -1,7 +1,0 @@
-{
-  "declared": "After first 48 control layouts yielded no DPO labels and after HEM internal validation, before main Gemma decisions or either LoRA update. No selection by new test timing.",
-  "common_n": 48,
-  "extra_n": 20,
-  "hard_transfer": "V22 calibration templates n059 n000 n037 (batch one); n071 n067 n055 (batch two). Each transfers a single signal nearest a seeded training-only ATPlace sample preferring reflected moves. Recompute assignments and complete proofs. Different seeds are not independent designs.",
-  "ablation": "Add low (learn order only) and pool (new candidate pool without learning) to both panels. Include concurrent pure math proof. All variants retained irrespective of results."
-}

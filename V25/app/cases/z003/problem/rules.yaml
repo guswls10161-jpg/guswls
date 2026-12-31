@@ -1,0 +1,38 @@
+layout:
+  L: 4
+  W: 2500
+  H: 5000
+signal:
+  N: 100
+  K: 1
+  G1: 100
+placement:
+  q: 3
+  p: 6
+  phi: 1.0
+routing:
+  rho:
+    M1: 0.2
+    M2: null
+    M3: null
+    M4: null
+  sigma:
+    G1: 0.2
+spec:
+  delta: 4
+  d_micro: 24
+  d_C4: 40
+  d_via: 8
+  sc:
+    micro: 48
+    C4: 152
+  sc_via:
+    micro: 20
+    C4: 28
+    via: 12
+  sc_wire:
+    micro: 18
+    C4: 26
+    via: 10
+    wire: 8
+eta: 25

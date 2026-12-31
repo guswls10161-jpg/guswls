@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyd
+*.dll
+*.so
+*.pdb
+*.log
+.env
+.build/
+runs/
+weights/Qwen3-8B/
+app/cases/*/problem/C4_candidate.csv

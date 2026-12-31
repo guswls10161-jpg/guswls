@@ -1,6 +1,0 @@
-{
-  "when": "Additional diagnostics before the second main update, selection lock and evaluation, after the historical comparison.",
-  "neutral": "Zero all raw Qwen ranking features on the full HEM trajectory, retain all numerical controls of the selected program.",
-  "hand": "No generated rule or generated controls at proof inference. Zero raw terms with a hand-coded regular schedule. HEM was trained in a solver with generated programs. Both extra arms retain the same physical route as full.",
-  "controls": {"legacy_branch":true,"limit":8,"scan":16,"rounds":30,"patience":5,"switch":5}
-}
