@@ -1,0 +1,29 @@
+{
+  "1": {
+    "cut": "(min(e,v)*max(g,r))",
+    "limit": 10,
+    "scan": 16,
+    "rounds": 20,
+    "patience": 5,
+    "switch": 3,
+    "legacy_branch": true
+  },
+  "2": {
+    "cut": "((s+e)+min(v,d))",
+    "limit": 14,
+    "scan": 24,
+    "rounds": 25,
+    "patience": 8,
+    "switch": 4,
+    "legacy_branch": true
+  },
+  "3": {
+    "cut": "min((e+g),max(f,d))",
+    "limit": 8,
+    "scan": 12,
+    "rounds": 20,
+    "patience": 5,
+    "switch": 5,
+    "legacy_branch": true
+  }
+}

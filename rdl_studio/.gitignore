@@ -1,0 +1,12 @@
+/runtime/
+/state/
+/config/local.toml
+/team_invite.txt
+/models/
+*.rdlkey
+*.py[cod]
+*.log
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env*

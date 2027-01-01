@@ -1,0 +1,400 @@
+{
+  "status": "PASS",
+  "verified": 9,
+  "cost_scale": 10000,
+  "totals": {
+    "final": {
+      "score": "80.975067007424",
+      "fraction": "6745263916857214368901027011559940295750676956666540464515165405642310732765/83300504292744505548379152453992490548781293239938660812010417753465616368"
+    }
+  },
+  "boards": [
+    {
+      "board": "small_1",
+      "input_sha256": {
+        "input_small_1.yaml": "c2a46ae64f786688275708b435f2abf7ff329e3ca7c916a2b322b40717f9c995",
+        "micro_bump.csv": "f504a0c977f9c9a5f15f1fa7bcc7a0a8fa8ea96a789fc09ff609488caa8e466b",
+        "C4_candidate.csv": "dca44b24e4d5ab9458030528df1c088035b7a5eb1dc82ae19d39354b9e608a97"
+      },
+      "route_sha256": "2d79513b370b39785ba2b4f0b93d9f15ab1df678c6a95c66321640db20fda092",
+      "audit_sha256": "5e7114030094bff0d5946246c3ef44cfede1d0c4b0d9c6a5e6717c05e495337b",
+      "replay_sha256": "864755525341716fda409b93e68d0e0deeaa18cc122f8ee1fcd098120ce6d75e",
+      "final_pair": [
+        22520,
+        10868
+      ],
+      "final_ticks": 378896730,
+      "lower_bound_scale": 100000000000,
+      "raw_lb": 3788967299585219,
+      "highest_cheaper_tick": 3788967297036189,
+      "unresolved": 0,
+      "gap": 0,
+      "wire_calls": 337,
+      "prefix_lp": 35,
+      "prefix_nodes": 1,
+      "solve_wall_seconds": 14.781000000000859,
+      "stage_wall_seconds": {
+        "raw": 6.015000000001237,
+        "prove": 4.765999999999622,
+        "replay": 3.688000000000102
+      },
+      "proof_cuts": 57,
+      "proof_lp": 39,
+      "branch_children": 4,
+      "prefix_seconds": 3.4905290999995486,
+      "physical_seconds": 0.09641960000044492,
+      "proof_seconds": 2.8552479000009043,
+      "independent_replay_seconds": 3.9918106000004627,
+      "pipeline": "verification_recovery",
+      "chosen": "mathematical",
+      "benchmark_ticks": 1132047217,
+      "summary_sha256": "83dab43fafb704e35d9d14e8fe1180c39fc99fd3a8c5f50ac065a703895d4497",
+      "weight": "1/15",
+      "final_score": "83.264976746990"
+    },
+    {
+      "board": "small_2",
+      "input_sha256": {
+        "input_small_2.yaml": "6a8b0a2909ad56bdd15e16b37741f4dc3bad1dbf02cf16959cc554e148fc1a1c",
+        "micro_bump.csv": "cb107ab56bab538e321fc4554bb2df79e45e0603857fe47cdd233e91820949c8",
+        "C4_candidate.csv": "dca44b24e4d5ab9458030528df1c088035b7a5eb1dc82ae19d39354b9e608a97"
+      },
+      "route_sha256": "c593cf0964b11425c7e07b03e23c2718a105b9d275f956b0f22cacaee2bf4e79",
+      "audit_sha256": "9405f7161ccf629853bf6590ebf00067351046dffad0200567c22b6fd47fbd2a",
+      "replay_sha256": "089feff6dc73c601fcc8872470f4e1276954a76b065cec1956c957475657159d",
+      "final_pair": [
+        9944,
+        6080
+      ],
+      "final_ticks": 185424185,
+      "lower_bound_scale": 100000000000,
+      "raw_lb": 1854241845922791,
+      "highest_cheaper_tick": 1854241816187485,
+      "unresolved": 0,
+      "gap": 0,
+      "wire_calls": 100,
+      "prefix_lp": 21,
+      "prefix_nodes": 1,
+      "solve_wall_seconds": 11.390999999999622,
+      "stage_wall_seconds": {
+        "raw": 3.610000000000582,
+        "prove": 3.7659999999996217,
+        "replay": 3.70299999999952
+      },
+      "proof_cuts": 0,
+      "proof_lp": 2,
+      "branch_children": 0,
+      "prefix_seconds": 1.6158880000002682,
+      "physical_seconds": 0.07868730000154756,
+      "proof_seconds": 1.9619040000015957,
+      "independent_replay_seconds": 3.5368392999989737,
+      "pipeline": "verification_recovery",
+      "chosen": "mathematical",
+      "benchmark_ticks": 611868490,
+      "summary_sha256": "254bb1d1acb0585719e438d69ee9175c9c0926db6beca416ab81eeeb77043dd0",
+      "weight": "1/15",
+      "final_score": "84.847709268376"
+    },
+    {
+      "board": "small_3",
+      "input_sha256": {
+        "input_small_3.yaml": "9a14c845cf0b73b1bfa9fa052528bdca1ba85e6bc804be5e9dbe81efd759fa84",
+        "micro_bump.csv": "59eabbf5330e5c777cb6926981d11b22c7acb67930a29d9bb9c33088337b96cc",
+        "C4_candidate.csv": "d7976975c42fdfb06ec333692aa4567adf03542bb2c18a9365c30185bf4e73ed"
+      },
+      "route_sha256": "ebbbfb25d9485d48b1010625e7c6c2feed8f6149a29f2f66e5f6aabda9f3f430",
+      "audit_sha256": "ea29862c647df8c4f26adcbe57d6c5b4c7a59dc1e4b3b253d4bdade55e6cc03a",
+      "replay_sha256": "3fec34b55c50f1faac9d2adcb6ec61f684103989044c195c953134e41331142b",
+      "final_pair": [
+        16160,
+        9436
+      ],
+      "final_ticks": 295045192,
+      "lower_bound_scale": 100000000000,
+      "raw_lb": 2950451917455182,
+      "highest_cheaper_tick": 2950451890270786,
+      "unresolved": 0,
+      "gap": 0,
+      "wire_calls": 220,
+      "prefix_lp": 28,
+      "prefix_nodes": 1,
+      "solve_wall_seconds": 12.671999999998661,
+      "stage_wall_seconds": {
+        "raw": 4.639999999999418,
+        "prove": 4.203000000001339,
+        "replay": 3.5469999999986612
+      },
+      "proof_cuts": 2,
+      "proof_lp": 4,
+      "branch_children": 0,
+      "prefix_seconds": 2.1414199999999255,
+      "physical_seconds": 0.09730299999864656,
+      "proof_seconds": 2.023416800000632,
+      "independent_replay_seconds": 3.6121576000005007,
+      "pipeline": "verification_recovery",
+      "chosen": "mathematical",
+      "benchmark_ticks": 798991598,
+      "summary_sha256": "75b6aec7c73520c6defb3e1d34db9d1a367e60b80f08c3e36de03fdf03232046",
+      "weight": "1/15",
+      "final_score": "81.536402088674"
+    },
+    {
+      "board": "medium_1",
+      "input_sha256": {
+        "input_medium_1.yaml": "16b937022221fc989721b22f1b27b5c9a68c7f468216ad92e6dff56e9b19c24b",
+        "micro_bump.csv": "bec3a1e665d6d41a7beb8515313d32a5a19ae6eefe9f0b6924933d57ae208505",
+        "C4_candidate.csv": "8656cbeffc1d36b9dba23af4f5252fc0b0ea995982dc33a95f24bced5431f481"
+      },
+      "route_sha256": "16cade0d35a02b25d76162ac63697a888ed215474e44f814f83c324b0d397b9d",
+      "audit_sha256": "4d14ac448352e6c3a18bac6a24413889c3a9b3da93e0184b6489aad728dac936",
+      "replay_sha256": "a54e01133d47bfdb5953fa0fa33d824eb59a95bc7b8b5a5df93e5b53e07baef9",
+      "final_pair": [
+        92233,
+        33024
+      ],
+      "final_ticks": 1389359887,
+      "lower_bound_scale": 100000000000,
+      "raw_lb": 13893598868380284,
+      "highest_cheaper_tick": 13893598865830018,
+      "unresolved": 0,
+      "gap": 0,
+      "wire_calls": 1128,
+      "prefix_lp": 89,
+      "prefix_nodes": 113,
+      "solve_wall_seconds": 134.15600000000086,
+      "stage_wall_seconds": {
+        "raw": 36.57799999999952,
+        "prove": 83.35999999999876,
+        "replay": 13.436999999999898
+      },
+      "proof_cuts": 2026,
+      "proof_lp": 865,
+      "branch_children": 420,
+      "prefix_seconds": 32.50052660000074,
+      "physical_seconds": 0.15359840000019176,
+      "proof_seconds": 80.98789190000207,
+      "independent_replay_seconds": 14.573897899997974,
+      "pipeline": "verification_recovery",
+      "chosen": "mathematical",
+      "benchmark_ticks": 4245132704,
+      "summary_sha256": "33bc7ad0a4b08dcae4d0d5b8b0261287652d582540e6e415379e435882ff843a",
+      "weight": "1/10",
+      "final_score": "83.635848583828"
+    },
+    {
+      "board": "medium_2",
+      "input_sha256": {
+        "input_medium_2.yaml": "61ec4685b8c74a191a8c8d7090aef900607941b43a951519a3abf60d16432a17",
+        "micro_bump.csv": "92c283b596f2ac4a82b5932ac0e3e7464d882fddfedc720235d4a674d2f13093",
+        "C4_candidate.csv": "8656cbeffc1d36b9dba23af4f5252fc0b0ea995982dc33a95f24bced5431f481"
+      },
+      "route_sha256": "539145958d090160cb87c3226bce8f2a561b42cd6e2110a9a2c9c5420b4c7129",
+      "audit_sha256": "ce7c0e4e7547eb84a356b51dfcbf1bd55cade43eca63ef1f8403ce5fef9a7472",
+      "replay_sha256": "1a10eed1e8be90f1598dd861f294e7da176e1c7144428e6035f0d99c92e1cfd7",
+      "final_pair": [
+        86048,
+        37276
+      ],
+      "final_ticks": 1387642248,
+      "lower_bound_scale": 100000000000,
+      "raw_lb": 13876422475101511,
+      "highest_cheaper_tick": 13876422472551058,
+      "unresolved": 0,
+      "gap": 0,
+      "wire_calls": 1112,
+      "prefix_lp": 142,
+      "prefix_nodes": 1,
+      "solve_wall_seconds": 82.51599999999962,
+      "stage_wall_seconds": {
+        "raw": 35.01600000000144,
+        "prove": 37.375,
+        "replay": 9.718999999999141
+      },
+      "proof_cuts": 487,
+      "proof_lp": 174,
+      "branch_children": 14,
+      "prefix_seconds": 32.736956400000054,
+      "physical_seconds": 0.17249070000070788,
+      "proof_seconds": 35.407467400000314,
+      "independent_replay_seconds": 11.229692000000796,
+      "pipeline": "verification_recovery",
+      "chosen": "mathematical",
+      "benchmark_ticks": 4806795648,
+      "summary_sha256": "b0c33eb4ba8e33e33506b74f1b6ae313bf3b048c23eda5d8e95efbbffcfa466b",
+      "weight": "1/10",
+      "final_score": "85.565828572540"
+    },
+    {
+      "board": "medium_3",
+      "input_sha256": {
+        "input_medium_3.yaml": "0a65243a5528183642c188b193ade3213b614d39770bb7a86644121c0d9c47c3",
+        "micro_bump.csv": "11ea1238bfbcf6f02297d1c2ea3318db9bebdf5902e44c12c29689b6870acb60",
+        "C4_candidate.csv": "5b2f5077f930ab784c398c351f3a86213ccf8bb35325dc797af83ce1a418a5a2"
+      },
+      "route_sha256": "06b88d95cd24bda4eeb1e12b86a73f0eb1ac95c5e14cafe30c592dc13d214c99",
+      "audit_sha256": "0d9d1fe4a02a5453378bfe9c80e5a3c7a8255e79baa224de24c0f964a4324c39",
+      "replay_sha256": "a624abd1b169171d299cc6521a0b2a9a78d4d9b5b9f2fe53157275dcc104fb31",
+      "final_pair": [
+        65544,
+        32060
+      ],
+      "final_ticks": 1108836868,
+      "lower_bound_scale": 100000000000,
+      "raw_lb": 11088368680967903,
+      "highest_cheaper_tick": 11088368678417252,
+      "unresolved": 0,
+      "gap": 0,
+      "wire_calls": 1112,
+      "prefix_lp": 23,
+      "prefix_nodes": 1,
+      "solve_wall_seconds": 15.95299999999952,
+      "stage_wall_seconds": {
+        "raw": 6.359000000000378,
+        "prove": 5.015999999999622,
+        "replay": 4.156000000000859
+      },
+      "proof_cuts": 3,
+      "proof_lp": 3,
+      "branch_children": 0,
+      "prefix_seconds": 4.173439800000779,
+      "physical_seconds": 0.16142279999985476,
+      "proof_seconds": 2.8455314000002545,
+      "independent_replay_seconds": 4.413711400000466,
+      "pipeline": "verification_recovery",
+      "chosen": "mathematical",
+      "benchmark_ticks": 3976717712,
+      "summary_sha256": "9bc190ca064aa359ad5b3c0e1ca613a9a4666ab6117fd082dea701a697a4a102",
+      "weight": "1/10",
+      "final_score": "86.058391011084"
+    },
+    {
+      "board": "large_1",
+      "input_sha256": {
+        "input_large_1.yaml": "ca45272df6a54cf0a97849f5619214ab68a0dbba1aecb663c7b2b8de9d83ca8f",
+        "micro_bump.csv": "5874516de2e7a7216375ba55b7ed7ebc8dc6c314e3a0e4b7692e9b058dcd0949",
+        "C4_candidate.csv": "6c5f9dc06acc92793384ff930125c40d9585df17f4762a52bf4f5ec5c793851c"
+      },
+      "route_sha256": "2c184f4aadc6424eaf4486790c6f431376860c928bac55f8233f311bb3572ddd",
+      "audit_sha256": "eec43e3c90e24dfb4b53d4f196f9e6590839b3cd9d0ed03e026c26c2adcffe6e",
+      "replay_sha256": "859c80bbec3c7cbe268e3a7ce944c0b06e5b699f9ca617f1803127b63d62f20d",
+      "final_pair": [
+        143200,
+        87344
+      ],
+      "final_ticks": 2667230694,
+      "lower_bound_scale": 100000000000,
+      "raw_lb": 26672306939190762,
+      "highest_cheaper_tick": 26672306936640671,
+      "unresolved": 0,
+      "gap": 0,
+      "wire_calls": 1991,
+      "prefix_lp": 45,
+      "prefix_nodes": 37,
+      "solve_wall_seconds": 100.17200000000048,
+      "stage_wall_seconds": {
+        "raw": 50.10900000000038,
+        "prove": 41.25,
+        "replay": 6.781000000000859
+      },
+      "proof_cuts": 388,
+      "proof_lp": 227,
+      "branch_children": 154,
+      "prefix_seconds": 45.932010399999854,
+      "physical_seconds": 0.5884815999997954,
+      "proof_seconds": 39.350768499998594,
+      "independent_replay_seconds": 8.242874499999743,
+      "pipeline": "verification_recovery",
+      "chosen": "mathematical",
+      "benchmark_ticks": 5901173860,
+      "summary_sha256": "568bc4d68a4841666e8c5ac7150958b4a3f66e5652f301157e8ce6db4e04ca86",
+      "weight": "1/6",
+      "final_score": "77.400846363134"
+    },
+    {
+      "board": "large_2",
+      "input_sha256": {
+        "input_large_2.yaml": "180d807811e906fe6102f7569d711841e43b8b08e103f265950d58fca8f13ab4",
+        "micro_bump.csv": "6f39bb78ea67a2d6f81167ba63e667775ff6da6b1f002f6f9dc2349e8f5adee7",
+        "C4_candidate.csv": "6c5f9dc06acc92793384ff930125c40d9585df17f4762a52bf4f5ec5c793851c"
+      },
+      "route_sha256": "badfc04ae923249ef3042897efaa22f780cf319891b08c7b52f38a313d7a4499",
+      "audit_sha256": "f7ceead47f56cbdd53413cd47462b27edbdccbb3fcb2c189e9215f5026e568cb",
+      "replay_sha256": "2e9cee71be3b7a52025235fea7b1e47e7a65651fe380f175b0979df25d5501d4",
+      "final_pair": [
+        126096,
+        91228
+      ],
+      "final_ticks": 2551118749,
+      "lower_bound_scale": 100000000000,
+      "raw_lb": 25511187486816729,
+      "highest_cheaper_tick": 25511187484266381,
+      "unresolved": 0,
+      "gap": 0,
+      "wire_calls": 6669,
+      "prefix_lp": 44,
+      "prefix_nodes": 1,
+      "solve_wall_seconds": 41.1869999999999,
+      "stage_wall_seconds": {
+        "raw": 27.67200000000048,
+        "prove": 7.04700000000048,
+        "replay": 5.140999999999622
+      },
+      "proof_cuts": 66,
+      "proof_lp": 32,
+      "branch_children": 0,
+      "prefix_seconds": 24.993606400001227,
+      "physical_seconds": 0.6780335999992531,
+      "proof_seconds": 5.1697918999980175,
+      "independent_replay_seconds": 5.327034500001901,
+      "pipeline": "verification_recovery",
+      "chosen": "mathematical",
+      "benchmark_ticks": 5237847119,
+      "summary_sha256": "f8bf14528d0091e44a4419e47bf90183e96e21198b3d3b541c485bd7fc6a2281",
+      "weight": "1/6",
+      "final_score": "75.647258396050"
+    },
+    {
+      "board": "large_3",
+      "input_sha256": {
+        "input_large_3.yaml": "b34e87cc6e75f17a6c8003ec346cb9b10623fb637e502ee91b51733fc9d62718",
+        "micro_bump.csv": "d201b6f68ec1b5762598948f3522f55d4fc2a820e4e92937af22d4ee5ac2e01e",
+        "C4_candidate.csv": "6c5f9dc06acc92793384ff930125c40d9585df17f4762a52bf4f5ec5c793851c"
+      },
+      "route_sha256": "e54adda9a96a7f207c02af54b7c5a7239f1f65930f9002ebf6c83845853471e3",
+      "audit_sha256": "91b69734b0fb56de0e16b014718aa7f2b563d9d7ff1b656264b633ddad0c60d1",
+      "replay_sha256": "55d116acddcc45cfb9506c4138e2019c0fe15e474460f577c957434bc68777bf",
+      "final_pair": [
+        169992,
+        76672
+      ],
+      "final_ticks": 2784225823,
+      "lower_bound_scale": 100000000000,
+      "raw_lb": 27842258225426186,
+      "highest_cheaper_tick": 27842258222876104,
+      "unresolved": 0,
+      "gap": 0,
+      "wire_calls": 1899,
+      "prefix_lp": 55,
+      "prefix_nodes": 1,
+      "solve_wall_seconds": 95.85900000000038,
+      "stage_wall_seconds": {
+        "raw": 55.20399999999972,
+        "prove": 31.686999999999898,
+        "replay": 6.688000000000102
+      },
+      "proof_cuts": 178,
+      "proof_lp": 107,
+      "branch_children": 16,
+      "prefix_seconds": 50.83873289999974,
+      "physical_seconds": 0.7026738000004116,
+      "proof_seconds": 29.736748600000283,
+      "independent_replay_seconds": 6.846681200000603,
+      "pipeline": "verification_recovery",
+      "chosen": "mathematical",
+      "benchmark_ticks": 6887086624,
+      "summary_sha256": "e3086f8d81e22180134537f950ef668d23a4a68ce6ad5bbf5fabdcc88c138017",
+      "weight": "1/6",
+      "final_score": "79.786621143274"
+    }
+  ]
+}

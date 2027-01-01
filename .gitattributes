@@ -1,0 +1,8 @@
+# Preserve the exact deployment bytes (DLL names, test inputs and asset hashes).
+* -text
+*.dll binary
+*.exe binary
+*.npz binary
+*.safetensors binary
+*.woff2 binary
+*.png binary

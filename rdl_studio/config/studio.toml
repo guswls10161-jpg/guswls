@@ -1,0 +1,32 @@
+# 공통 기본값. PC별 변경은 config/local.toml에 저장한다. 모듈 변경은 reload.cmd로 적용한다.
+[server]
+port = 3141
+task_timeout_seconds = 240
+# 문제 파일과 결과 원본은 state/ 아래에 저장한다.
+
+[modules]
+# 팀이 작성해 이 PC에서 신뢰하는 파이썬 모듈만 사용한다.
+solver = "precision.primary.intervene:solve"
+advisor = "intelligence:Advisor"
+dialogue = "intelligence.chat.dialogue"
+
+[model]
+# auto, cpu, gpu. auto는 GPU가 부족하면 배선 증거와 규칙 답변으로 시작한다.
+mode = "auto"
+weights = "models/Qwen3-8B"
+python = ""
+libraries = "runtime/gpu_packages"
+
+[learning]
+# 검산한 개선 사례를 동의한 경우에만 저장한다. hour는 이전 설정과의 호환용이다.
+enabled = true
+hour = 3
+
+[database]
+# sqlite, supabase 또는 external. 다른 DB로 전환해도 이전 기록은 자동 이전되지 않는다.
+mode = "sqlite"
+wsl_distribution = ""
+
+[sharing]
+metrics_port = 39441
+# 공유 상태는 운영자가 share 또는 unshare로 바꾼다. ZIP은 항상 공유 해제로 시작한다.

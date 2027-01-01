@@ -1,0 +1,695 @@
+.menu,
+.modal {
+  background: white;
+  border: 1px solid #d5e1f0;
+  box-shadow: 0 10px 30px #12346421;
+  border-radius: 12px;
+  z-index: 70;
+}
+.menu {
+  min-width: 196px;
+  padding: 6px;
+}
+.menu a {
+  border-radius: 7px;
+  padding: 9px 12px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 14px;
+  font-weight: 530;
+  color: #38536e;
+}
+.menu a[data-highlighted] {
+  outline: 0;
+  background: #edf5ff;
+  color: #145bbf;
+}
+.menu a[data-disabled] {
+  opacity: 0.5;
+  pointer-events: none;
+}
+.scrim,
+.mobileShade {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: #0b203c61;
+}
+.modal {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 16px;
+  width: min(520px, 94vw);
+  max-height: 90dvh;
+  display: flex;
+  flex-direction: column;
+}
+.modal.wide {
+  width: min(890px, 95vw);
+}
+.modalTitle {
+  border-bottom: 1px solid var(--line);
+  padding: 14px 18px 14px 24px;
+  justify-content: space-between;
+}
+.modalTitle h2 {
+  font-size: 19px;
+}
+.modalBody {
+  padding: 20px 24px 24px;
+  overflow: auto;
+}
+.uploadForm,
+.samples,
+.lookup {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.uploadForm,
+.samples {
+  padding-top: 18px;
+}
+.uploadForm label,
+.samples h4 {
+  font-weight: 650;
+}
+.uploadForm input[type="text"],
+.lookup input:not([type="checkbox"]) {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #c8d9ef;
+  padding: 10px 12px;
+  margin-top: 7px;
+  font-weight: 470;
+}
+.droparea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1.5px dashed #93b7e3;
+  border-radius: 12px;
+  padding: 25px 10px;
+  gap: 6px;
+  color: #205cac;
+  background: #f6faff;
+}
+.droparea svg {
+  margin-bottom: 8px;
+}
+.droparea span {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #637b9d;
+}
+.droparea.over,
+.droparea:hover {
+  background: #e7f1ff;
+}
+.fileChips {
+  display: flex;
+  overflow: auto;
+  gap: 5px;
+  max-width: 100%;
+  margin-bottom: 7px;
+}
+.fileChips:empty {
+  display: none;
+}
+.fileChips > div {
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  width: max-content;
+  gap: 7px;
+  padding: 5px 7px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background: #f5f9ff;
+}
+.fileChips span {
+  max-width: 135px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.fileChips img {
+  border-radius: 4px;
+  width: 34px;
+  height: 34px;
+  object-fit: cover;
+}
+.textlink {
+  color: #155eb9;
+  gap: 5px;
+  width: fit-content;
+  font-size: 13px;
+  font-weight: 600;
+}
+.textlink:hover {
+  text-decoration: underline;
+}
+.samples section > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+.samples section button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 15px 3px;
+  border: 1px solid #ccdcef;
+  border-radius: 8px;
+  color: #294870;
+  font-size: 13px;
+}
+.samples section button:hover {
+  background: #edf6ff;
+}
+.prosePanel > .info {
+  align-items: flex-start;
+  gap: 13px;
+}
+.info b {
+  font-size: 16px;
+}
+.prosePanel h3 {
+  margin: 18px 0 6px;
+}
+.prosePanel h3:first-child {
+  margin-top: 0;
+}
+.prosePanel p + p,
+.info p {
+  margin-top: 5px;
+}
+.auditBox {
+  margin-top: 12px;
+  background: #f6faff;
+  font-size: 13px;
+}
+.deltas {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-top: 8px;
+  font-variant-numeric: tabular-nums;
+}
+.deltas span {
+  display: flex;
+  justify-content: space-between;
+}
+.lookup > div {
+  height: 36dvh;
+  overflow: auto;
+  border-top: 1px solid var(--line);
+}
+.lookup label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #e9eff6;
+  padding: 9px 4px;
+  cursor: pointer;
+  color: #355276;
+  font-size: 14px;
+  font-weight: 620;
+}
+.lookup label span {
+  margin-left: auto;
+  font-size: 13px;
+  color: #68809e;
+  font-weight: 450;
+}
+.preview {
+  margin: auto;
+  max-height: 70dvh;
+  object-fit: contain;
+}
+.waitingPanel {
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  color: #365889;
+  min-height: 400px;
+  padding: 24px;
+  text-align: center;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.waitingPanel .runNote {
+  max-width: 32em;
+  color: #536f8e;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.toast {
+  position: fixed;
+  max-width: 90vw;
+  left: 50%;
+  bottom: 32px;
+  translate: -50% 0;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 14px 20px;
+  z-index: 150;
+  color: white;
+  background: #223954;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px #0b315128;
+  overflow-wrap: anywhere;
+}
+.spin {
+  animation: rotate 1.3s linear infinite;
+}
+@keyframes rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (min-width: 900px) {
+  .fold .rail {
+    display: none;
+  }
+  .fold .openMenu {
+    display: flex;
+  }
+}
+@media (min-width: 1550px) {
+  .workspace {
+    grid-template-columns: minmax(0, 1.23fr) minmax(0, 1fr);
+  }
+  .right {
+    --edge: 30px;
+  }
+  .drawing {
+    padding: 26px 29px 21px;
+  }
+  .resultTop {
+    padding-top: 26px;
+  }
+  .rowTitle h2 {
+    font-size: 20px;
+  }
+  .intro p,
+  .hotspot p,
+  .bubble {
+    font-size: 15px;
+  }
+  .intro,
+  .hotspot {
+    padding: 20px;
+  }
+  .intro h3 {
+    font-size: 17px;
+  }
+  .prompts button,
+  .subtle,
+  .belowBoard,
+  .netlist,
+  .composerFoot button {
+    font-size: 14px;
+  }
+  .numbers {
+    margin: 25px 0;
+  }
+  .numbers label {
+    font-size: 14px;
+  }
+  .inputBox {
+    padding: 14px;
+  }
+  .inputBox textarea {
+    font-size: 15px;
+  }
+}
+@media (max-width: 1210px) {
+  .workspace {
+    grid-template-columns: minmax(0, 1.15fr) minmax(370px, 1fr);
+  }
+  .drawing {
+    padding: 17px;
+  }
+  .right {
+    --edge: 16px;
+  }
+  .resultTop {
+    padding-top: 17px;
+  }
+  .numbers > div {
+    padding-left: 12px;
+  }
+  .numbers small {
+    font-size: 12px;
+  }
+  .frameHeader {
+    padding: 0 18px;
+  }
+  .layer {
+    min-width: 48px;
+  }
+  .belowBoard span {
+    max-width: 68%;
+    text-align: right;
+  }
+  .belowBoard,
+  .subtle {
+    font-size: 11px;
+  }
+  .canvasArea {
+    padding: 15px;
+  }
+}
+@media (min-width: 900px) and (max-width: 1040px) {
+  .rail {
+    width: 185px;
+  }
+  .railLogo {
+    padding: 0 10px;
+    gap: 7px;
+  }
+  .railLogo strong {
+    font-size: 17px;
+  }
+  .railActions,
+  .railFoot {
+    padding-inline: 9px;
+  }
+  .navItem {
+    font-size: 14px;
+    padding-inline: 9px;
+  }
+  .modelTile {
+    padding: 8px;
+    gap: 7px;
+  }
+  .modelTile small {
+    font-size: 10px;
+  }
+  .workspace {
+    grid-template-columns: minmax(0, 1fr) minmax(339px, 1.02fr);
+  }
+  .layerRow {
+    gap: 5px;
+  }
+  .numbers strong {
+    font-size: 18px;
+  }
+  .numbers small {
+    font-size: 11px;
+  }
+  .intro,
+  .hotspot {
+    padding: 12px;
+  }
+  .intro p,
+  .prompts button {
+    font-size: 12px;
+  }
+}
+@media (max-height: 830px) and (min-width: 761px) {
+  .topbar,
+  .railLogo {
+    height: 56px;
+  }
+  .canvasArea {
+    padding-block: 14px;
+  }
+  .frameHeader {
+    height: 55px;
+  }
+  .resultTop,
+  .drawing {
+    padding-top: 15px;
+  }
+  .drawing {
+    padding-bottom: 13px;
+  }
+  .numbers {
+    margin: 12px 0 14px;
+  }
+  .numbers strong {
+    font-size: 21px;
+  }
+  .compose {
+    padding-block: 7px 14px;
+  }
+  .layerRow {
+    margin-block: 12px;
+  }
+  .scrollpane {
+    padding-block: 11px;
+  }
+  .intro,
+  .hotspot {
+    padding: 12px 14px;
+  }
+  .intro p,
+  .hotspot p,
+  .bubble {
+    font-size: 13px;
+    line-height: 1.64;
+  }
+  .inputBox textarea {
+    min-height: 36px;
+    font-size: 13px;
+  }
+  .inputBox {
+    padding: 9px 12px 8px;
+  }
+  .tabs button {
+    height: 30px;
+    font-size: 13px;
+  }
+  .prompts button {
+    font-size: 11px;
+  }
+}
+@media (max-width: 899px) {
+  .rail {
+    display: none;
+  }
+  .showNav .rail {
+    display: flex;
+    position: fixed;
+    z-index: 50;
+    width: min(265px, 86vw);
+  }
+  .openMenu {
+    display: inline-flex;
+  }
+  .crumb,
+  .topActions {
+    gap: 8px;
+  }
+  .topbar {
+    padding: 0 16px;
+  }
+  .workspace {
+    grid-template-columns: minmax(0, 1fr) minmax(350px, 1fr);
+  }
+  .frameHeader {
+    padding-inline: 16px;
+  }
+  .meta {
+    font-size: 12px;
+  }
+}
+@media (max-width: 760px) {
+  .topbar {
+    height: 56px;
+  }
+  .crumb strong {
+    font-size: 14px;
+  }
+  .topActions .saveNote,
+  .topActions .button > svg:last-child,
+  .meta,
+  .crumb > span,
+  .crumb > svg {
+    display: none;
+  }
+  .canvasArea {
+    padding: 10px;
+    display: block;
+  }
+  .frameHeader {
+    padding: 0 15px;
+    gap: 9px;
+    height: 56px;
+  }
+  .frameHeader h1 {
+    font-size: 16px;
+  }
+  .chipIcon {
+    width: 29px;
+    height: 29px;
+    border-radius: 8px;
+  }
+  .spec {
+    font-size: 12px;
+  }
+  .workspace {
+    display: block;
+  }
+  .drawing {
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 14px;
+  }
+  .rowTitle h2 {
+    font-size: 16px;
+  }
+  .layerRow {
+    margin: 12px 0;
+  }
+  .layer {
+    height: 27px;
+    min-width: 46px;
+    font-size: 11px;
+  }
+  .boardHolder {
+    height: clamp(315px, 52dvh, 540px);
+    flex: unset;
+  }
+  .belowBoard {
+    font-size: 11px;
+  }
+  .belowBoard span {
+    max-width: 63%;
+  }
+  .right {
+    --edge: 14px;
+  }
+  .scrollpane {
+    height: auto;
+    max-height: 65dvh;
+    min-height: 0;
+    flex: unset;
+  }
+  .numbers {
+    margin: 16px 0;
+  }
+  .numbers strong {
+    font-size: 20px;
+  }
+  .intro p,
+  .hotspot p,
+  .prompts button {
+    font-size: 13px;
+  }
+  .prompts button {
+    font-size: 11px;
+    padding: 5px 9px;
+  }
+  .intro,
+  .hotspot {
+    padding: 12px;
+  }
+  .modalBody {
+    padding: 15px;
+  }
+  .samples section button {
+    font-size: 12px;
+  }
+  .composerFoot .formats {
+    display: none;
+  }
+  .inputBox textarea {
+    font-size: 16px;
+  }
+}
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.options span {
+  display: grid;
+  gap: 1px;
+  font-size: 12px;
+  line-height: 1.45;
+}
+.options span b {
+  font-size: 14px;
+  color: var(--ink);
+}
+.proposal .options span + span {
+  border-left: 1px solid var(--line);
+  padding-left: 16px;
+}
+.proposal .inspect {
+  font-size: 12px;
+  color: #1459bf;
+}
+.proposal .inspect:hover {
+  text-decoration: underline;
+}
+.proposal {
+  padding: 12px 14px;
+  gap: 6px;
+}
+.proposal label {
+  margin: 0;
+  padding-block: 5px;
+}
+.proposal .button {
+  height: 36px;
+}
+.restore {
+  color: #a14e14;
+  background: #ffefce;
+  border-radius: 6px;
+  padding: 6px 9px;
+}
+.returnPanel {
+  padding: 12px var(--edge) 22px;
+}
+@media (max-height: 850px) and (min-width: 761px) {
+  .reviewing .numbers {
+    margin-top: 9px;
+    margin-bottom: 11px;
+  }
+  .reviewing .numbers strong {
+    font-size: 18px;
+  }
+  .reviewing .numbers > div {
+    gap: 1px;
+  }
+  .reviewing .prompts {
+    display: none;
+  }
+  .reviewing .inputBox textarea {
+    height: 30px !important;
+    min-height: 30px;
+  }
+  .reviewing .composerFoot {
+    padding-top: 0;
+  }
+  .reviewing .inputBox:focus-within textarea {
+    height: auto !important;
+  }
+  .reviewing .inputBox {
+    padding: 8px 10px;
+  }
+  .reviewing .proposal {
+    padding: 9px 13px;
+  }
+  .reviewing .proposal label {
+    font-size: 12px;
+    padding-block: 3px;
+  }
+  .reviewing .proposal .button {
+    height: 33px;
+    font-size: 13px;
+  }
+}
